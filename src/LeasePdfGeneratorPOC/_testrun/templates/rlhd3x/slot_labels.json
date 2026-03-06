@@ -1,0 +1,21 @@
+{
+  "18": "Landlord.Email",
+  "19": "Landlord.Phone",
+  "20": "Tenant.Email",
+  "21": "Tenant.Phone",
+  "22": "Premises.StreetNumber",
+  "23": "Premises.StreetName1",
+  "42": "Premises.StreetName2",
+  "24": "Premises.StreetType",
+  "25": "Premises.UnitDesignator",
+  "26": "Premises.City",
+  "27": "Premises.Zip",
+  "32": "Rent.Amount",
+  "33": "Rent.DueDayText",
+  "36": "Term.StartMonth",
+  "37": "Term.StartDay",
+  "38": "Term.StartYear",
+  "34": "Term.EndMonth",
+  "35": "Term.EndDay",
+  "57": "Term.EndYear"
+}

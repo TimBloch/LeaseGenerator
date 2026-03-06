@@ -1,0 +1,3132 @@
+{
+  "1": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "2": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "3": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "5": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "11": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "13": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "14": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "15": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "16": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "17": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "18": {
+    "suggestedKey": "Landlord.Email",
+    "confidence": 0.95,
+    "reason": "email pattern"
+  },
+  "19": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "20": {
+    "suggestedKey": "Landlord.Email",
+    "confidence": 0.95,
+    "reason": "email pattern"
+  },
+  "21": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "22": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "23": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "24": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "26": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "27": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "29": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "30": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "31": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "32": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "34": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "35": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "36": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "37": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "38": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "42": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "44": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "46": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "54": {
+    "suggestedKey": "Landlord.Email",
+    "confidence": 0.95,
+    "reason": "email pattern"
+  },
+  "56": {
+    "suggestedKey": "Landlord.Email",
+    "confidence": 0.95,
+    "reason": "email pattern"
+  },
+  "57": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "58": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "62": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "64": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "65": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "66": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "67": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "68": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "69": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "70": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "71": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "72": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "73": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "74": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "75": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "76": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "77": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "78": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "79": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "80": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "81": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "82": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "83": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "84": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "85": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "86": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "87": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "88": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "93": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "94": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "95": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "97": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "98": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "99": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "101": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "102": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "103": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "105": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "106": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "110": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "113": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "116": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "117": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "118": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "120": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "121": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "122": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "123": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "124": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "125": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "126": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "127": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "139": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "140": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "145": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "147": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "150": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "151": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "152": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "153": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "154": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "157": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "159": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "162": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "163": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "172": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "173": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "176": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "178": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "179": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "180": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "181": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "182": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "183": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "186": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "188": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "189": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "191": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "195": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "199": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "204": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "207": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "209": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "212": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "215": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "217": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "218": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "225": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "226": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "227": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "230": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "232": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "233": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "243": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "244": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "256": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "261": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "272": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "275": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "277": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "282": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "290": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "297": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "298": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "301": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "309": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "321": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "333": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "346": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "352": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "353": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "354": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "355": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "356": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "358": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "359": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "360": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "364": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "367": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "368": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "369": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "376": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "382": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "383": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "384": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "385": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "400": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "412": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "417": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "420": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "423": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "424": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "425": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "426": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "427": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "431": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "432": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "433": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "434": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "435": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "437": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "439": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "441": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "442": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "446": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "447": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "449": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "450": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "453": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "462": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "464": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "470": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "472": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "473": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "476": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "478": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "479": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "480": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "481": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "483": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "484": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "488": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "489": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "491": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "492": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "493": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "494": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "495": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "497": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "499": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "502": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "503": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "504": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "505": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "506": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "508": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "512": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "514": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "516": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "518": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "520": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "521": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "523": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "524": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "527": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "528": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "530": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "531": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "532": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "535": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "538": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "543": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "547": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "549": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "553": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "554": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "560": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "563": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "570": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "574": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "577": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "578": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "579": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "584": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "585": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "587": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "589": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "591": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "593": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "595": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "598": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "603": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "604": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "606": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "610": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "611": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "619": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "632": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "633": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "634": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "635": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "636": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "638": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "640": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "642": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "649": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "651": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "660": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "662": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "664": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "668": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "670": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "672": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "673": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "674": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "680": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "681": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "683": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "690": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "691": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "692": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "695": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "704": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "705": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "706": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "709": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "710": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "711": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "712": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "715": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "716": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "719": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "727": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "728": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "730": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "731": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "739": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "741": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "742": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "745": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "748": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "753": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "765": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "766": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "767": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "771": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "773": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "776": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "777": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "782": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "784": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "785": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "786": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "787": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "793": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "794": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "795": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "796": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "797": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "798": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "799": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "804": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "806": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "807": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "812": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "813": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "815": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "816": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "818": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "823": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "825": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "829": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "833": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "839": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "848": {
+    "suggestedKey": "Term.StartDate",
+    "confidence": 0.85,
+    "reason": "date text"
+  },
+  "857": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "861": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "864": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "867": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "869": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "870": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "871": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "875": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "876": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "885": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "886": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "887": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "889": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "893": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "899": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "902": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "907": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "908": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "911": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "915": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "917": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "918": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "940": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "941": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "944": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "946": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "949": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "950": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "951": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "961": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "963": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "967": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "978": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "982": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "984": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "986": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "987": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "990": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "991": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "995": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1004": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1008": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1012": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1015": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1022": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1025": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1029": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1032": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1035": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1036": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1041": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1047": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1048": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1056": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1064": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1065": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1068": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1071": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1072": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1073": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1075": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1077": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1084": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1087": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1091": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1099": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1100": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1102": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1104": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1105": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1106": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1107": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1109": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1111": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1112": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1115": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "1116": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1121": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1127": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1140": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1147": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1150": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1187": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1196": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1206": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1208": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1212": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1213": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1219": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1222": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1225": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1228": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1229": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1232": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1236": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1237": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1238": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1239": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1240": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1245": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1247": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1254": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1256": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1257": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1259": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1261": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1265": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1266": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1268": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1271": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1273": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1280": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1287": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1291": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1294": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1296": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1298": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1300": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1307": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1308": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1310": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1312": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1315": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1318": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1319": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1324": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "1326": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1327": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1331": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1334": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1336": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1339": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1340": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1344": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1346": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1347": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1348": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1350": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1352": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1353": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1354": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1360": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1362": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1367": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1368": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1385": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1390": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1391": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1392": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1394": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1397": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1408": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1412": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1415": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1421": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1423": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1424": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1427": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1435": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1438": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1440": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1443": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1448": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1450": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1451": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1452": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1459": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1462": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1465": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1466": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1471": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1472": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1476": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1478": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1481": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1485": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1491": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1492": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1494": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1496": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1502": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "1508": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1512": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1513": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1516": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1520": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1522": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1523": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1524": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1525": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1527": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1530": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1535": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1538": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1550": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1552": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1553": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1554": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1555": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1557": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1558": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1559": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1560": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1562": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1563": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1564": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1565": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1566": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1579": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1591": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1595": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1598": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1601": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1608": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1618": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1623": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1629": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1633": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1640": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1643": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1644": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1645": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1649": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1650": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1651": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1652": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1655": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1656": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1665": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1666": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1671": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  },
+  "1681": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1685": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1687": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1693": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1695": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1697": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1701": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1702": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1706": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1711": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1712": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1713": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1714": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1715": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1716": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1720": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1721": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1723": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1727": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1731": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1733": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1738": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1741": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1742": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1751": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1754": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1755": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1756": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1757": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1758": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1762": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1763": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1764": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1769": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1770": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1771": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1777": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1780": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1781": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1782": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1786": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1788": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1793": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1795": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1801": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1802": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1803": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1806": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1807": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1808": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1809": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1810": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1814": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1818": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1825": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1837": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1839": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1845": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1846": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1848": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1849": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1850": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1851": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1854": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1860": {
+    "suggestedKey": "Tenant.Names",
+    "confidence": 0.8,
+    "reason": "name-like text"
+  },
+  "1871": {
+    "suggestedKey": "Rent.Amount",
+    "confidence": 0.85,
+    "reason": "currency pattern"
+  },
+  "1873": {
+    "suggestedKey": "Landlord.Phone",
+    "confidence": 0.9,
+    "reason": "phone pattern"
+  }
+}

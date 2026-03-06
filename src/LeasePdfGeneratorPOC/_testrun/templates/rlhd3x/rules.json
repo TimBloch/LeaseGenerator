@@ -1,0 +1,17 @@
+{
+  "skip_if_empty": true,
+  "flags": {
+    "Options.PetsAllowed": {
+      "required_for_keys": [
+        "Options.PetsDescription",
+        "Deposits.PetDeposit"
+      ]
+    },
+    "Fees.LateFeeEnabled": {
+      "required_for_keys": [
+        "Fees.LateFeeAmount",
+        "Fees.LateFeeGraceDays"
+      ]
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\slotlabelbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\slotlabelbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\leasepdfgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\leasepdfgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\suggestedlabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\suggestedlabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\slotbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\slotbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\leasepacketcomposer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\leasepacketcomposer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\fontresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\fontresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\leasepdfgeneratorpoc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\leasepdfgeneratorpoc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\templates\\rlhd3x\\mapping.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\templates\\rlhd3x\\mapping.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|c:\\users\\tim\\source\\repos\\leasegenerator\\src\\leasepdfgeneratorpoc\\anchorfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F6D4E7-5B97-4E52-9E3D-FA3E6F1F8F2E}|src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj|solutionrelative:src\\leasepdfgeneratorpoc\\anchorfinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:323948898:0:{81164725-9a96-4ece-a4cb-440d8fd285e5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SlotLabelBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\SlotLabelBuilder.cs",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\SlotLabelBuilder.cs",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\SlotLabelBuilder.cs",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\SlotLabelBuilder.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:59:20.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SuggestedLabel.cs",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\SuggestedLabel.cs",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\SuggestedLabel.cs",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\SuggestedLabel.cs",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\SuggestedLabel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:58:47.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SlotBox.cs",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\SlotBox.cs",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\SlotBox.cs",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\SlotBox.cs",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\SlotBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:57:59.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LeasePacketComposer.cs",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\LeasePacketComposer.cs",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\LeasePacketComposer.cs",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\LeasePacketComposer.cs",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\LeasePacketComposer.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwDQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T17:23:47.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\Program.cs",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\Program.cs",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\Program.cs",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwCYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:38:18.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FontResolver.cs",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\FontResolver.cs",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\FontResolver.cs",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\FontResolver.cs",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\FontResolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:37:30.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "mapping.json",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\templates\\rlhd3x\\mapping.json",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\templates\\rlhd3x\\mapping.json",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\templates\\rlhd3x\\mapping.json",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\templates\\rlhd3x\\mapping.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T15:29:24.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeasePdfGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\LeasePdfGenerator.cs",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\LeasePdfGenerator.cs",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\LeasePdfGenerator.cs",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\LeasePdfGenerator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:27:11.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnchorFinder.cs",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\AnchorFinder.cs",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\AnchorFinder.cs",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\AnchorFinder.cs",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\AnchorFinder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:22:52.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LeasePdfGeneratorPOC.csproj",
+              "DocumentMoniker": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj",
+              "RelativeDocumentMoniker": "src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj",
+              "ToolTip": "C:\\Users\\Tim\\source\\repos\\LeaseGenerator\\src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj",
+              "RelativeToolTip": "src\\LeasePdfGeneratorPOC\\LeasePdfGeneratorPOC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-04T14:16:03.208Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "key": "Landlord.Email",
+    "page": 2,
+    "anchor": "Landlord's E-mail Address:",
+    "occurrence": 0,
+    "dx": 220,
+    "dy": 0,
+    "maxWidth": 260,
+    "fontSize": 10,
+    "format": null
+  },
+  {
+    "key": "Landlord.Phone",
+    "page": 2,
+    "anchor": "Landlord's Telephone Number:",
+    "occurrence": 0,
+    "dx": 220,
+    "dy": 0,
+    "maxWidth": 260,
+    "fontSize": 10,
+    "format": null
+  },
+  {
+    "key": "Tenant.Email",
+    "page": 2,
+    "anchor": "Tenant's E-mail Address:",
+    "occurrence": 0,
+    "dx": 200,
+    "dy": 0,
+    "maxWidth": 260,
+    "fontSize": 10,
+    "format": null
+  },
+  {
+    "key": "Tenant.Phone",
+    "page": 2,
+    "anchor": "Tenant's Telephone Number:",
+    "occurrence": 0,
+    "dx": 200,
+    "dy": 0,
+    "maxWidth": 260,
+    "fontSize": 10,
+    "format": null
+  },
+  {
+    "key": "Premises.AddressLine",
+    "page": 2,
+    "anchor": "street address",
+    "occurrence": 0,
+    "dx": -420,
+    "dy": -2,
+    "maxWidth": 640,
+    "fontSize": 10,
+    "format": null
+  },
+  {
+    "key": "Premises.Zip",
+    "page": 2,
+    "anchor": "zip code",
+    "occurrence": 0,
+    "dx": -70,
+    "dy": -2,
+    "maxWidth": 120,
+    "fontSize": 10,
+    "format": null
+  },
+  {
+    "key": "Term.StartDate",
+    "page": 2,
+    "anchor": "beginning on",
+    "occurrence": 0,
+    "dx": 110,
+    "dy": 0,
+    "maxWidth": 200,
+    "fontSize": 10,
+    "format": null
+  },
+  {
+    "key": "Term.EndDate",
+    "page": 2,
+    "anchor": "ending",
+    "occurrence": 0,
+    "dx": 95,
+    "dy": 0,
+    "maxWidth": 200,
+    "fontSize": 10,
+    "format": null
+  }
+]

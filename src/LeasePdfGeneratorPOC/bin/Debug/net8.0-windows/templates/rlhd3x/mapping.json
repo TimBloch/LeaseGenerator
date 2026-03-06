@@ -1,0 +1,68 @@
+[
+  {
+    "key": "Landlord.NameAddress",
+    "page": 2,
+    "anchor": "(name and address of owner of the property)",
+    "occurrence": 0,
+    "dx": -260,
+    "dy": -6,
+    "maxWidth": 740,
+    "fontSize": 11,
+    "format": null
+  },
+  {
+    "key": "Tenant.Names",
+    "page": 2,
+    "anchor": "(name(s) of person(s) to whom the property is leased)",
+    "occurrence": 0,
+    "dx": -170,
+    "dy": -6,
+    "maxWidth": 740,
+    "fontSize": 11,
+    "format": null
+  },
+  {
+    "key": "Premises.AddressLine",
+    "page": 2,
+    "anchor": "(street address)",
+    "occurrence": 0,
+    "dx": -420,
+    "dy": -6,
+    "maxWidth": 740,
+    "fontSize": 10,
+    "format": null
+  },
+  {
+    "key": "Term.StartDate",
+    "page": 2,
+    "anchor": "beginning on",
+    "occurrence": 0,
+    "dx": 95,
+    "dy": 0,
+    "maxWidth": 180,
+    "fontSize": 10,
+    "format": "date_long"
+  },
+  {
+    "key": "Term.EndDate",
+    "page": 2,
+    "anchor": "ending",
+    "occurrence": 0,
+    "dx": 75,
+    "dy": 0,
+    "maxWidth": 180,
+    "fontSize": 10,
+    "format": "date_long"
+  },
+  {
+    "key": "Rent.InstallmentAmount",
+    "page": 2,
+    "anchor": "$____________ per installment.",
+    "occurrence": 0,
+    "dx": -170,
+    "dy": 0,
+    "maxWidth": 120,
+    "fontSize": 10,
+    "format": "currency"
+  }
+]
